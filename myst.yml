@@ -17,6 +17,7 @@ project:
     - file: 04-reading-files.md
     - file: 05-branch-summary.md
     - file: 06-filter-sort-export.md
+    - file: 07-clean-sales-data.md
 site:
   template: book-theme
   title: Google Colab-ийн үндэс
