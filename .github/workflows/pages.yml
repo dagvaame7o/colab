@@ -22,12 +22,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/configure-pages@v5
         id: pages
       - name: Build Jupyter Book
         run: npx --yes mystmd@1.15.0 build --html
         env:
           BASE_URL: ${{ steps.pages.outputs.base_path }}
+      - name: Build JupyterLite practice
+        run: |
+          python -m pip install -r lite-requirements.txt
+          python -m pip download --only-binary=:all: --no-deps --dest _build/lite-wheels comm==0.2.3
+          jupyter lite build --contents lite-content --piplite-wheels _build/lite-wheels --no-sourcemaps --output-dir _build/html/lite
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _build/html
