@@ -12,6 +12,7 @@ project:
     - file: index.md
     - file: 01-how-colab-works.md
     - file: 02-notebook-cells.md
+    - file: 03-runtime-order.md
 site:
   template: book-theme
   title: Google Colab-ийн үндэс
