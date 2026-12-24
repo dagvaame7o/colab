@@ -16,6 +16,7 @@ project:
     - file: 03-runtime-order.md
     - file: 04-reading-files.md
     - file: 05-branch-summary.md
+    - file: 06-filter-sort-export.md
 site:
   template: book-theme
   title: Google Colab-ийн үндэс
