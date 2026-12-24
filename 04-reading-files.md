@@ -30,7 +30,7 @@ description: Runtime-ийн түр хадгалалт, Google Drive, файлы�
 | **Тооцооллын орчны түр хадгалалт** | **Files** хэсгээс оруулна. Ердийн зам нь `/content/cafe_sales.csv`. | Өмнөх виртуал машинд оруулсан файлаа дахин байршуулна. |
 | **Google Drive** | Drive-д файлаа хадгалаад Colab-д холбоно. Жишээ зам нь `/content/drive/MyDrive/ESE_Colab_04/cafe_sales.xlsx`. | Drive дахь эх файл үлдэнэ. Шинэ орчноос Drive-тай дахин холбогдож файлаа уншина. |
 
-Notebook-оо Google Drive-д хадгалсан үед бичсэн код, тайлбар, хадгалах тохиргоонд орсон гаралт notebook файлд үлдэнэ. Харин Files хэсгээр түр байршуулсан өгөгдөл нь тухайн виртуал машинд тусдаа байдаг. Notebook-ээ хүнд өгөхдөө код нь өгөгдлөө хаанаас уншихыг тайлбарлаарай. {cite:p}`google-colab-faq,google-colab-external-data`
+Notebook-ээ хүнд өгөхдөө өгөгдлийн файл хаана байгаа, код түүнд ямар замаар хандахыг хамт бичээрэй. {cite:p}`google-colab-faq,google-colab-external-data`
 
 Энд **шинэ виртуал машин** гэдэг нь түр файл хадгалж байсан орчин солигдохыг хэлж байна. 2-р бүлэгт үзсэн **Restart session** нь Python-ийн санах ойг дахин эхлүүлэх үйлдэл. Файл байгаа эсэхийг **Files** хэсгээс эсвэл замыг нь шалгаж тогтооно. {cite:p}`google-colab-faq,jupyter-notebook,python-pathlib`
 
@@ -80,12 +80,12 @@ CSV-д Excel шиг ажлын хуудас байдаггүй. Excel файл �
 
 ## 3.5. Файл зөв уншигдсан эсэхийг шалгах
 
-Хүснэгтийн эхний мөрүүд, хэмжээс, баганын нэрсийг харна. Энэ жишээнд CSV болон Excel хоёулаа **12 мөр, 7 багана** өгөх ёстой. `date` баганыг огноогоор ашиглах бол хоёр функцэд `parse_dates=["date"]` гэж зааж болно. Баганын өгөгдлийн төрлүүдийг `dtypes`-аар харна. {cite:p}`pandas-tabular,pandas-read-csv,pandas-read-excel`
+Файлаа зөв сонгосон эсэхийг хүснэгтийн хэмжээ, баганын нэрээр эхэлж шалгана. Энэ жишээнд CSV болон Excel хоёулаа **12 мөр, 7 багана** өгөх ёстой. Нэг хэвийн огноотой файлыг уншихдаа `parse_dates=["date"]` гэж зааж болно. Баганын төрөл, дутуу утга, давхардлыг [4-р бүлэгт](06-filter-sort-export.md) тэмдэглэж сурна. {cite:p}`pandas-tabular,pandas-read-csv,pandas-read-excel`
 
 ```python
 print(sales_csv.shape, sales_excel.shape)
 print(sales_csv.columns.tolist())
-print(sales_excel.dtypes)
+print(sales_excel.columns.tolist())
 ```
 
 | Илэрсэн асуудал | Эхлээд шалгах зүйл |
@@ -95,6 +95,16 @@ print(sales_excel.dtypes)
 | Excel-ийн ажлын хуудас олдохгүй байна | `pd.ExcelFile(excel_path).sheet_names` ажиллуулаад нэрийг нь яг тааруул. |
 
 Шаардлагатай бол `Path(excel_path).is_file()`-ээр тухайн замд файл байгаа эсэхийг шалгаж болно. Энэ үйлдэлд эхлээд `from pathlib import Path` гэж оруулна. {cite:p}`python-pathlib,pandas-read-csv,pandas-read-excel`
+
+### GitHub дахь дадлагын файлыг шууд унших
+
+`read_csv()`-д компьютер эсвэл Drive дахь замын оронд CSV файлын шууд холбоос өгч болно. Дараагийн бүлгүүдийн бэлэн notebook-ууд жишээ өгөгдлөө ингэж уншдаг. Файлыг өөрөө байршуулсан бол `source`-д **Copy path**-аар хуулсан замаа бичнэ. {cite:p}`pandas-read-csv,google-colab-external-data`
+
+```python
+source = "https://raw.githubusercontent.com/dagvaame7o/colab/main/data/cafe_sales.csv"
+sales = pd.read_csv(source, encoding="utf-8")
+sales.head(3)
+```
 
 ## 3.6. Веб дээр хадгалалтын ялгааг турших
 
