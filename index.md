@@ -25,6 +25,7 @@ Colab дээр ажиллах үндсэн баримтыг **notebook** гэд�
 - [1-р бүлэг. Colab хэрхэн ажилладаг вэ?](01-how-colab-works.md)
 - [2-р бүлэг. Notebook үүсгэж, тооцоогоо тайлбарлах](02-notebook-cells.md)
 - [3-р бүлэг. Нүдний дараалал, runtime-ийн санах ой ба алдаа](03-runtime-order.md)
+- [4-р бүлэг. Colab-д файл оруулах, CSV ба Excel унших](04-reading-files.md)
 
 ## Эх сурвалж
 

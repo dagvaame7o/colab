@@ -31,3 +31,16 @@ div:has(> iframe[title="Runtime-ийн санах ой ба NameError-ийн и�
     height: 930px;
   }
 }
+
+div:has(> iframe[title="Колабын түр файл ба Google Drive-ийн интерактив дасгал"]) {
+  height: 730px;
+  padding-bottom: 0 !important;
+  border: 1px solid #c8d6e1;
+  border-radius: 0.65rem;
+  overflow: hidden;
+}
+@media (max-width: 650px) {
+  div:has(> iframe[title="Колабын түр файл ба Google Drive-ийн интерактив дасгал"]) {
+    height: 980px;
+  }
+}
