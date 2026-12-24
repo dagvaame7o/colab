@@ -15,6 +15,7 @@ project:
     - file: 02-notebook-cells.md
     - file: 03-runtime-order.md
     - file: 04-reading-files.md
+    - file: 05-branch-summary.md
 site:
   template: book-theme
   title: Google Colab-ийн үндэс
