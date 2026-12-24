@@ -18,3 +18,13 @@ div:has(> iframe[title^="JupyterLite дээр"]) {
   border-radius: 0.65rem;
   overflow: hidden;
 }
+
+main article.article {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+main article.article :is(pre, code, input, textarea, [contenteditable]) {
+  -webkit-user-select: text;
+  user-select: text;
+}
