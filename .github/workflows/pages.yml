@@ -34,7 +34,7 @@ jobs:
       - name: Build JupyterLite practice
         run: |
           python -m pip install -r lite-requirements.txt
-          python -m pip download --only-binary=:all: --no-deps --dest _build/lite-wheels comm==0.2.3
+          python -m pip download --only-binary=:all: --no-deps --dest _build/lite-wheels comm==0.2.3 openpyxl==3.1.5 et-xmlfile==2.0.0
           jupyter lite build --contents lite-content --piplite-wheels _build/lite-wheels --no-sourcemaps --output-dir _build/html/lite
       - name: Keep links to merged chapters working
         run: |
