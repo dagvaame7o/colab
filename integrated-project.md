@@ -5,7 +5,7 @@ description: Шинэ гүйлгээний файл уншиж, шалгаж, ц
 
 Кофе шопын хоёр салбарын **12-р сарын 7–13-ны борлуулалтыг** харьцуулъя. Долоо хоногийн нийт дүнгээр аль салбар тэргүүлсэн бэ? Тухайн салбар өдөр бүр тэргүүлсэн үү? Асуултад хариулахын тулд нэг гүйлгээний түвшний өгөгдлөөс эхэлж, салбарын болон өдрийн дүнг гаргана.
 
-[**Дадлагын notebook-ийг Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/08-integrated-project.ipynb) · [Notebook файл татах](/notebooks/08-integrated-project.ipynb) · [Эх CSV файл татах](/data/cafe_sales_project_raw.csv)
+[**Дадлагын notebook-ийг Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/08-integrated-project.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=08-integrated-project.ipynb) · [Эх CSV файл татах](https://dagvaame7o.github.io/colab/_public/data/cafe_sales_project_raw.csv)
 
 ## 8.1. Өгөгдөлтэй танилцах
 
@@ -48,5 +48,5 @@ description: Шинэ гүйлгээний файл уншиж, шалгаж, ц
 :::{dropdown} Жишиг бодолтыг нээх
 Өөрийн тооцоог дуусгасны дараа цэвэрлэгээний шийдвэр болон дүгнэлтээ тулгаарай.
 
-[Жишиг бодолтыг Colab дээр нээх](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/08-integrated-project-solution.ipynb) · [Жишиг notebook файл татах](/notebooks/08-integrated-project-solution.ipynb)
+[Жишиг бодолтыг Colab дээр нээх](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/08-integrated-project-solution.ipynb) · [Жишиг notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=08-integrated-project-solution.ipynb)
 :::

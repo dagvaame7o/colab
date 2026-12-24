@@ -5,7 +5,7 @@ description: Цэвэрлэсэн гүйлгээг өдөр, салбараар 
 
 [5-р бүлэгт](07-clean-sales-data.md) цэвэрлэсэн гүйлгээгээр хоёр асуултад хариулъя. **Хоёр өдрийн нийлбэрээр аль салбар тэргүүлсэн бэ? Тухайн салбар өдөр бүр тэргүүлсэн үү?** Эхлээд салбар бүрийн, дараа нь өдөр ба салбарын дүнг тооцно.
 
-[Цэвэрлэсэн жишээ CSV татах](/data/cafe_sales_clean.csv)
+[Цэвэрлэсэн жишээ CSV татах](https://dagvaame7o.github.io/colab/_public/data/cafe_sales_clean.csv)
 
 ## 6.1. Гүйлгээний хүснэгтийг бэлтгэх
 
@@ -65,7 +65,7 @@ summary.round(2)
 :width: 100%
 :::
 
-[Дасгалыг тусдаа цонхоор нээх](/interactive/branch-summary.html)
+[Дасгалыг тусдаа цонхоор нээх](https://dagvaame7o.github.io/colab/_public/interactive/branch-summary.html)
 
 R012-г түр орхиход Хотхоны дундаж **34 166.67-оос 19 000 төгрөг** болж буурна. Медиан **20 000 төгрөг** хэвээр байна. Төв салбарын тооцоо хоёр хувилбарт ижил. Энэ нь тухайн өгөгдөл дэх нэг өндөр дүнтэй гүйлгээнд хоёр хэмжүүр хэр мэдрэмтгий байгааг харуулж байна. {cite:p}`openstax-business-center`
 
@@ -168,9 +168,9 @@ Notebook-ийг нээгээд кодын нүд бүрийг дээрээс д�
 
 ## 6.8. Colab дээр өөрөө ажиллах
 
-[Салбарын дундаж ба медианы notebook](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/05-branch-summary.ipynb) дээр R012-г оруулсан, түр орхисон хоёр хувилбарыг харьцуулна. Дараа нь дараах notebook-оор өдөр, салбарын хүснэгтээ байгуулна.
+[Салбарын дундаж ба медианы notebook](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/05-branch-summary.ipynb) дээр R012-г оруулсан, түр орхисон хоёр хувилбарыг харьцуулна. [Салбарын нэгтгэлийн notebook татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=05-branch-summary.ipynb). Дараагийн notebook-оор өдөр, салбарын хүснэгтээ байгуулна.
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/08-daily-sales-pivot.ipynb) · [Notebook файл татах](/notebooks/08-daily-sales-pivot.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/08-daily-sales-pivot.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=08-daily-sales-pivot.ipynb)
 
 1. Анхны нөхцөлөөр хоёр pivot хүснэгтийг байгуулж, салбар бүрийн нийт борлуулалт ба гүйлгээний тоог тэмдэглэ.
 2. `min_sales_mnt = 35000` нөхцөлөөр дахин тооцоод босготой тэнцүү дүн орсон эсэхийг шалга.

@@ -5,7 +5,7 @@ description: Гүйлгээний хүснэгтийг шалгаж, мөр ба
 
 Төв салбарын **25 000 төгрөг ба түүнээс дээш** дүнтэй гүйлгээг өндөр дүнгээс нь эхлүүлж жагсаая. Бид [3-р бүлэгт](04-reading-files.md) уншсан 12 гүйлгээг ашиглана. Эхлээд нэг мөр юуг илэрхийлж байгааг, дараа нь дүнгээр шүүж болох эсэхийг нягталъя.
 
-[Жишээ CSV файл татах](/data/cafe_sales.csv)
+[Жишээ CSV файл татах](https://dagvaame7o.github.io/colab/_public/data/cafe_sales.csv)
 
 ## 4.1. Уншсан өгөгдлөө шалгах
 
@@ -111,7 +111,7 @@ Notebook-ийг нээгээд кодын нүд бүрийг дээрээс д�
 
 ## 4.6. Colab дээр өөрөө ажиллах
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/06-filter-sort-export.ipynb) · [Notebook файл татах](/notebooks/06-filter-sort-export.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/06-filter-sort-export.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=06-filter-sort-export.ipynb)
 
 1. Борлуулалтын өгөгдлийг уншаад Төв салбарын 25 000 ₮ ба түүнээс дээш дүнтэй гүйлгээг шүү.
 2. Үр дүнг дүнгээр буурах, тэнцүү дүнг гүйлгээний дугаараар өсөх дарааллаар эрэмбэл.

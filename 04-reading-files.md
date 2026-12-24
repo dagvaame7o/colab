@@ -11,7 +11,7 @@ description: Runtime-ийн түр хадгалалт, Google Drive, файлы�
 
 Доорх хоёр файлд **кофе шопын хоёр салбарын 12 зохиомол гүйлгээ** бий. Нэг мөр нь нэг гүйлгээ. Excel хувилбарын ажлын хуудасны нэр **Sales**.
 
-[CSV файл татах](/data/cafe_sales.csv) · [Excel файл татах](/data/cafe_sales.xlsx)
+[CSV файл татах](https://dagvaame7o.github.io/colab/_public/data/cafe_sales.csv) · [Excel файл татах](https://dagvaame7o.github.io/colab/_public/data/cafe_sales.xlsx)
 
 | Багана | Утга |
 |---|---|
@@ -53,7 +53,7 @@ sales_csv.head(3)
 
 ## 3.4. Drive-д байгаа Excel файлыг унших
 
-[Excel файлыг](/data/cafe_sales.xlsx) Google Drive-ийн **My Drive** доторх **ESE_Colab_04** гэсэн хавтсанд оруулна. Дараа нь энэ нүдийг ажиллуулж Drive-тай холбогдох цонхны зөвшөөрлийг өөрийн Google бүртгэлээр баталгаажуулна. `drive.mount()` команд нь Drive дахь файл руу Colab-ийн кодоос хандах боломж олгоно. {cite:p}`google-colab-external-data,google-colab-faq`
+[Excel файлыг](https://dagvaame7o.github.io/colab/_public/data/cafe_sales.xlsx) Google Drive-ийн **My Drive** доторх **ESE_Colab_04** гэсэн хавтсанд оруулна. Дараа нь энэ нүдийг ажиллуулж Drive-тай холбогдох цонхны зөвшөөрлийг өөрийн Google бүртгэлээр баталгаажуулна. `drive.mount()` команд нь Drive дахь файл руу Colab-ийн кодоос хандах боломж олгоно. {cite:p}`google-colab-external-data,google-colab-faq`
 
 ```python
 from google.colab import drive
@@ -115,11 +115,11 @@ sales.head(3)
 :width: 100%
 :::
 
-[Дасгалыг тусдаа цонхоор нээх](/interactive/file-storage.html)
+[Дасгалыг тусдаа цонхоор нээх](https://dagvaame7o.github.io/colab/_public/interactive/file-storage.html)
 
 ## 3.7. Colab дээр өөрөө ажиллах
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/04-reading-files.ipynb) · [Notebook файл татах](/notebooks/04-reading-files.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/04-reading-files.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=04-reading-files.ipynb)
 
 1. Notebook-оо Drive-д хуулбарлаад эхний нүднүүдийг ажиллуул. Энэ хэсэг номын репозитороос жишээ файлуудыг түр хадгалалтад татаж, хоёр хүснэгтийг харьцуулна.
 2. CSV-г энэ бүлгийн холбоосоор компьютертоо татаад, Colab-ийн **Files → Upload**-аар өөрөө оруул. Хуулсан замаар `read_csv()` ажиллуул.

@@ -5,7 +5,7 @@ description: Алдаатай борлуулалтын CSV-г pandas-аар он
 
 Кофе шопын борлуулалтын тайлан гаргахын өмнө **нэг гүйлгээ нэг мөр болсон эсэх**, **огноо ба дүн зөв төрлөөр уншигдсан эсэх**, **ямар мэдээлэл дутуу байгааг** шалгая. Энд [3-р бүлгийн](04-reading-files.md) 12 гүйлгээнд зориуд алдаа оруулсан сургалтын CSV ашиглана.
 
-[Алдаатай жишээ CSV татах](/data/cafe_sales_dirty.csv)
+[Алдаатай жишээ CSV татах](https://dagvaame7o.github.io/colab/_public/data/cafe_sales_dirty.csv)
 
 ## 5.1. Эхлээд оношлох
 
@@ -132,7 +132,7 @@ Notebook-ийг нээгээд кодын нүд бүрийг дээрээс д�
 
 ## 5.7. Colab дээр өөрөө ажиллах
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/07-clean-sales-data.ipynb) · [Notebook файл татах](/notebooks/07-clean-sales-data.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/07-clean-sales-data.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=07-clean-sales-data.ipynb)
 
 1. Эх CSV-д хэдэн мөр, дутуу утга байгааг тэмдэглэ. R007-ийн хоёр мөрийг тулга.
 2. Бүрэн ижил хуулбарыг хасаж, `cups` болон `date`-ийн төрлийг зас.

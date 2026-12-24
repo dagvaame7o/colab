@@ -52,7 +52,7 @@ unit_price * 3
 :width: 100%
 :::
 
-[Дасгалыг тусдаа цонхоор нээх](/interactive/runtime.html)
+[Дасгалыг тусдаа цонхоор нээх](https://dagvaame7o.github.io/colab/_public/interactive/runtime.html)
 
 Симуляц нь энэ хоёр нүдний үйлдлийг загварчилсан. Доорх Colab дадлагад яг ижил алхмыг жинхэнэ Python орчинд туршина. Таах, ажиллуулах, учрыг тайлбарлах, өөрчилж турших дарааллыг PRIMM сургалтын аргаас авсан. {cite:p}`sentance-primm`
 
@@ -73,7 +73,7 @@ Notebook-д харагдаж буй дүн өмнөх тооцооных бай�
 
 ## 1.5. Colab дээр өөрөө ажиллах
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/01-how-colab-works.ipynb) · [Notebook файл татах](/notebooks/01-how-colab-works.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/01-how-colab-works.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=01-how-colab-works.ipynb)
 
 1. Дадлагын notebook-ийг нээгээд өөрийн Drive-д хуулбар хадгал.
 2. Эхний үнийг 5 000 байхад хоёр нүдийг дарааллаар ажиллуул. Ямар дүн гарсныг бич.

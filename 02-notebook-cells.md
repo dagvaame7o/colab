@@ -91,7 +91,7 @@ Notebook-оо хадгалахаасаа өмнө дээрээс нь уншаа
 :width: 100%
 :::
 
-[Дасгалыг тусдаа цонхоор нээх](/interactive/notebook-cells.html)
+[Дасгалыг тусдаа цонхоор нээх](https://dagvaame7o.github.io/colab/_public/interactive/notebook-cells.html)
 
 Симуляц нь энэ бүлгийн бэлэн жишээнүүдээр ажиллана. Доорх Colab дадлагад өөрөө шинэ нүд үүсгэж, код болон бичвэрээ засаж туршина.
 
@@ -156,7 +156,7 @@ NameError: name 'revenue' is not defined
 :width: 100%
 :::
 
-[Дасгалыг тусдаа цонхоор нээх](/interactive/runtime-order.html)
+[Дасгалыг тусдаа цонхоор нээх](https://dagvaame7o.github.io/colab/_public/interactive/runtime-order.html)
 
 Симуляц дээр энэ жишээний гурван нүдийг туршина. Доорх notebook дээр ижил алхмыг Python-ийн жинхэнэ runtime-д давтана.
 
@@ -164,7 +164,7 @@ NameError: name 'revenue' is not defined
 
 **А. Notebook үүсгэж, дүнгээ тайлбарлах**
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/02-notebook-cells.ipynb) · [Notebook файл татах](/notebooks/02-notebook-cells.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/02-notebook-cells.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=02-notebook-cells.ipynb)
 
 1. Дадлагын notebook-ийг уншаад өөрийн Drive-д хуулбарлана.
 2. Colab-ийн **File** цэсээр тусдаа шинэ notebook нээгээд **02_Өдрийн_борлуулалт** гэж нэрлэ.
@@ -174,7 +174,7 @@ NameError: name 'revenue' is not defined
 
 **Б. Кодын дараалал ба runtime-ийг шалгах**
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/03-runtime-order.ipynb) · [Notebook файл татах](/notebooks/03-runtime-order.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/03-runtime-order.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=03-runtime-order.ipynb)
 
 1. Notebook-оо Drive-д хуулбарлаад гурван кодын нүдээ дээрээс доош ажиллуул.
 2. Үнийг 6 000 болгож зас. 1, 2, 3-р нүдийг тус тусад нь ажиллуулахад **өмнөх гаралт ямар алхамд өөрчлөгдөж байгааг** тэмдэглэ.

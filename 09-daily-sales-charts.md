@@ -5,7 +5,7 @@ description: Өдөр, салбараар нэгтгэсэн борлуулал�
 
 Нэг өдөр аль салбар илүү борлуулалттай байсан бэ? Маргааш нь салбар тус бүрийн борлуулалт хэрхэн өөрчлөгдсөн бэ? [6-р бүлэгт](08-daily-sales-pivot.md) гаргасан өдөр, салбарын дөрвөн мөрөөр энэ хоёр асуултыг авч үзье.
 
-[Өдөр, салбараар нэгтгэсэн CSV татах](/data/cafe_sales_daily.csv)
+[Өдөр, салбараар нэгтгэсэн CSV татах](https://dagvaame7o.github.io/colab/_public/data/cafe_sales_daily.csv)
 
 ## 7.1. Графикт оруулах хүснэгтийг бэлтгэх
 
@@ -163,7 +163,7 @@ Notebook-ийг нээгээд кодын нүд бүрийг дээрээс д�
 
 ## 7.5. Colab дээр өөрөө ажиллах
 
-[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/09-daily-sales-charts.ipynb) · [Notebook файл татах](/notebooks/09-daily-sales-charts.ipynb)
+[**Colab дээр нээх**](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/09-daily-sales-charts.ipynb) · [Notebook файл татах](https://dagvaame7o.github.io/colab/_public/notebooks/download.html?file=09-daily-sales-charts.ipynb)
 
 1. 6-р бүлгээс хадгалсан файлаа оруулж, өдрийн хоёр графикийг байгуул. Нэг өдрийн салбаруудын зөрүүг баганан графикаас унш.
 2. `view_branch = "Төв"` гэж өөрчлөөд дараагийн нүдүүдийг ажиллуул. Өдрийн өөрчлөлт `−50 000 ₮` болохыг шалга.
