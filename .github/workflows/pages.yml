@@ -36,6 +36,14 @@ jobs:
           python -m pip install -r lite-requirements.txt
           python -m pip download --only-binary=:all: --no-deps --dest _build/lite-wheels comm==0.2.3
           jupyter lite build --contents lite-content --piplite-wheels _build/lite-wheels --no-sourcemaps --output-dir _build/html/lite
+      - name: Keep links to merged chapters working
+        run: |
+          add_redirect() {
+            mkdir -p "_build/html/$1"
+            printf '<!doctype html>\n<html lang="mn"><meta charset="utf-8"><title>Бүлэг шилжсэн</title><meta http-equiv="refresh" content="0; url=../%s"><p><a href="../%s">Шинэ бүлэг рүү очих</a></p></html>\n' "$2" "$2" > "_build/html/$1/index.html"
+          }
+          add_redirect runtime-order 'notebook-cells/#runtime-order-basics'
+          add_redirect branch-summary 'daily-sales-pivot/#branch-summary-basics'
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _build/html

@@ -1,7 +1,7 @@
 version: 1
 project:
   title: Google Colab-ийн үндэс
-  description: Ажиллах зарчим ба анхны дадлага · ESE Mongolia
+  description: Notebook-оос борлуулалтын нэгдсэн шинжилгээ хүртэл · ESE Mongolia
   github: https://github.com/dagvaame7o/colab
   bibliography:
     - references.bib
@@ -13,13 +13,12 @@ project:
     - file: index.md
     - file: 01-how-colab-works.md
     - file: 02-notebook-cells.md
-    - file: 03-runtime-order.md
     - file: 04-reading-files.md
-    - file: 05-branch-summary.md
     - file: 06-filter-sort-export.md
     - file: 07-clean-sales-data.md
     - file: 08-daily-sales-pivot.md
     - file: 09-daily-sales-charts.md
+    - file: integrated-project.md
 site:
   template: book-theme
   title: Google Colab-ийн үндэс

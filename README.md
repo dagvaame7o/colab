@@ -1,9 +1,10 @@
 # Google Colab-ийн үндэс
 
-ESE Mongolia-ийн монгол хэлээр бэлтгэсэн Jupyter Book. Эхний бүлэгт notebook, runtime, санах ой болон хадгалалтыг хоёр нүдтэй жишээгээр тайлбарлана.
+ESE Mongolia-ийн монгол хэлээр бэлтгэсэн найман бүлэгтэй Jupyter Book. Colab дээр notebook үүсгэхээс эхлээд борлуулалтын өгөгдөл унших, цэвэрлэх, нэгтгэх, дүрслэх хүртэл суралцана. Төгсгөлийн бүлэг нь бие дааж гүйцэтгэх нэгдсэн дадлага.
 
-- [Номын эхний бүлэг](01-how-colab-works.md)
-- [Colab дадлага](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/01-how-colab-works.ipynb)
+- [Номыг GitHub Pages дээр унших](https://dagvaame7o.github.io/colab/)
+- [Нэгдсэн дадлагын заавар](integrated-project.md)
+- [Нэгдсэн дадлагыг Colab дээр нээх](https://colab.research.google.com/github/dagvaame7o/colab/blob/main/notebooks/08-integrated-project.ipynb)
 
 ## Хөрвүүлж үзэх
 
