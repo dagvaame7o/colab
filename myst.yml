@@ -19,6 +19,7 @@ project:
     - file: 06-filter-sort-export.md
     - file: 07-clean-sales-data.md
     - file: 08-daily-sales-pivot.md
+    - file: 09-daily-sales-charts.md
 site:
   template: book-theme
   title: Google Colab-ийн үндэс

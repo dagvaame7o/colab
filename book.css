@@ -61,7 +61,8 @@ div:has(> iframe[title="Салбарын дундаж ба медианы инт
 div:has(> iframe[title="JupyterLite дээрх pandas дадлага"]),
 div:has(> iframe[title="JupyterLite дээр мөр шүүх, эрэмбэлэх, CSV хадгалах дадлага"]),
 div:has(> iframe[title="JupyterLite дээр өгөгдөл цэвэрлэх дадлага"]),
-div:has(> iframe[title="JupyterLite дээр борлуулалтын pivot хүснэгт байгуулах дадлага"]) {
+div:has(> iframe[title="JupyterLite дээр борлуулалтын pivot хүснэгт байгуулах дадлага"]),
+div:has(> iframe[title="JupyterLite дээр борлуулалтын график байгуулах дадлага"]) {
   height: clamp(620px, 82vh, 840px);
   padding-bottom: 0 !important;
   border: 1px solid #c8d6e1;
