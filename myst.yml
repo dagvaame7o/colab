@@ -1,0 +1,19 @@
+version: 1
+project:
+  title: Google Colab-ийн үндэс
+  description: Ажиллах зарчим ба анхны дадлага · ESE Mongolia
+  github: https://github.com/dagvaame7o/colab
+  bibliography:
+    - references.bib
+  static_files:
+    - interactive
+    - notebooks
+  toc:
+    - file: index.md
+    - file: 01-how-colab-works.md
+site:
+  template: book-theme
+  title: Google Colab-ийн үндэс
+  options:
+    style: book.css
+    logo_text: ESE Mongolia
